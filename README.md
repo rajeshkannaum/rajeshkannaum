@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Rajesh Kanna U M</h1>
+<h1 align="center">Hi I'm RajeshKanna U M</h1>
 <h3 align="center">Junior Software Developer | Full-Stack Web Developer | AI Enthusiast</h3>
 
 <p align="center">
