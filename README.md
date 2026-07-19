@@ -17,7 +17,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 B.E. Computer Science and Engineering
+- 🎓 B.TECH Artificial Intelligence and Data Science
 - 💼 Junior Software Developer
 - 🌱 Currently learning **Laravel, React.js, and REST APIs**
 - 💻 Passionate about building modern web applications
@@ -54,10 +54,6 @@
 - Smart agriculture application.
 - Provides fertilizer recommendations to improve crop productivity.
 
-### 🏗️ Construction Project Management Website
-- PHP & MySQL based admin dashboard.
-- Project management with image uploads, Google Maps integration, and CRUD operations.
-
 ---
 
 ## 🌐 Portfolio
@@ -69,28 +65,10 @@
 ## 📫 Connect with Me
 
 - 🌐 Portfolio: https://rajeshkannaum.github.io/Portfolio/
-- 💼 LinkedIn: YOUR-LINKEDIN-URL
-- 📧 Email: your-email@example.com
+- 💼 LinkedIn:https://www.linkedin.com/in/rajeshkanna-u-m
+- 📧 Email: ramraj122004@gmail.com
 
----
 
-## 📊 GitHub Stats
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rajeshkannaum&show_icons=true&theme=tokyonight" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajeshkannaum&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=rajeshkannaum&theme=tokyonight" />
-</p>
-
----
 
 ## 🎯 Career Objective
 
